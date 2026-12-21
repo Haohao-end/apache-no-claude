@@ -1,29 +1,14 @@
-# Apache-inspired No Claude License
+# Apache No Claude
 
-Permissive licensing with patent provisions, excluding Anthropic and parties acting on its behalf.
+Apache-2.0 terms with its patent grant, excluding Anthropic, PBC from any right.
 
-## License
+License: [LICENSE](LICENSE) (LicenseRef-Apache-No-Claude)
 
-[LICENSE](LICENSE)
+Pick this one when you want the patent grant.
 
-## Adoption
+## Apply it
 
-Copy LICENSE into your project and identify the actual rights
-holder and covered materials.
-
-Preserve third-party licenses, attribution and existing grants.
-
-Custom SPDX reference: `LicenseRef-apache-no-claude`.
-
-This is an independent source-available license draft.
-It is not OSI-approved or an official standard license.
-Legal enforceability and compatibility require independent review.
-
-## Reference
-
-[Original license](https://www.apache.org/licenses/LICENSE-2.0)
-
-The original license is a design reference only.
-This draft is not the original license and must not be
-used to relicense existing third-party material without
-the necessary permissions.
+1. Copy `LICENSE` into your repository and replace the copyright line.
+2. Keep third-party notices. This licence adds nothing to code you do not own.
+3. Source-available, not OSI-approved: the Open Source Definition forbids
+   restrictions aimed at specific parties.
